@@ -97,6 +97,7 @@ enum PanicCode{
     // All ob-board peripheral failures should report from the 50-59 range, but may be device specific
     // DO NOT USE ANYTHING BETWEEN 50 AND 60 HERE - used by implementing boards/libraries
     DEVICE_PERIPHERAL_ERROR = 50,
+    DEVICE_USB_ERROR = 51,
 
     // Non-recoverable error in the JACDAC stack
     DEVICE_JACDAC_ERROR = 60,
